@@ -57,7 +57,7 @@
 
 ## Engineering Standards
 
-* **No Cherry-Picked Benchmarks:** Held-out evaluation splits are hash-isolated from training data (SHA-256 + substring guards in CI), and negative findings—such as the `43.8 pp` `pass@3` vs. `pass^3` gap and Run 1's `75.00%` multi-turn OWASP Agentic transfer gap—are documented upfront in each `CASE_STUDY.md`.
+* **No Cherry-Picked Benchmarks:** Held-out evaluation splits are hash-isolated from training data (SHA-256 + substring guards in CI), and negative findings—such as the `43.8 pp` `pass@3` vs. `pass^3` gap and Run 1's `75.00%` multi-turn OWASP Agentic transfer gap are documented upfront in each `CASE_STUDY.md`.
 * **Adversarial Verification in CI:** Grader code is tested against explicit exploit scripts (source-DB tampering, SQLite `VIEW` spoofing, static output hardcoding), not just happy-path fixtures.
 * **Reproducible & NDA-Safe:** Every prompt, task container, exploit, and annotation across this portfolio is 100% original academic/synthetic work over public models, dual-licensed `MIT` (code) + `CC-BY-4.0` (datasets & rubrics).
 
