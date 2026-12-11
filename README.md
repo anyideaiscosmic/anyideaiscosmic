@@ -1,5 +1,26 @@
 <div align="center">
 
+## GitHub Activity & Contribution Graph
+
+<p align="center">
+  <!-- Extended GitHub Stats Card -->
+  <img src="https://github-stats-extended.vercel.app/api?username=anyideaiscosmic&show_icons=true&theme=prussian&rank_icon=github" height="195" alt="Musa's GitHub Stats" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <!-- Extended Top Languages Card (Standard Layout) -->
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=anyideaiscosmic&theme=prussian" height="195" alt="Most Used Languages" />
+</p>
+
+<!-- Decorative Contribution Snake -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anyideaiscosmic/anyideaiscosmic/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anyideaiscosmic/anyideaiscosmic/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/anyideaiscosmic/anyideaiscosmic/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
+
+</div>
+
 # AI Evaluation, Red-Teaming & Post-Training Engineering
 
 **Reproducible evaluation harnesses, anti-reward-hacking agent sandboxes, and closed-loop post-training pipelines that turn silent LLM failures into CI-gated engineering gains.**
@@ -54,30 +75,7 @@
 
 Open to **AI Evaluation / Post-Training Engineering** roles and **fixed-scope B2B evaluation sprints** (agent verifier hardening, CI reliability & trace auditing, OWASP red-teaming + over-refusal baselines, and STEM rubric / judge calibration).
 
-* **LinkedIn:** [linkedin.com/in/[your-linkedin-handle]](https://www.linkedin.com/in/[your-linkedin-handle])
-* **Email:** [your-email@domain.com](mailto:[your-email@domain.com])
+* **LinkedIn:** [linkedin.com/in/muhammad-musa-ali-daud-iswandoko/](https://www.linkedin.com/in/muhammad-musa-ali-daud-iswandoko/)
+* **Email:** [cosmic0411@gmail.com](mailto:cosmic0411@gmail.com)
 
 ---
-
-<div align="center">
-
-## GitHub Activity & Contribution Graph
-
-<p align="center">
-  <!-- Extended GitHub Stats Card -->
-  <img src="https://github-stats-extended.vercel.app/api?username=anyideaiscosmic&show_icons=true&theme=prussian&rank_icon=github" height="195" alt="Musa's GitHub Stats" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <!-- Extended Top Languages Card (Standard Layout) -->
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=anyideaiscosmic&theme=prussian" height="195" alt="Most Used Languages" />
-</p>
-
-<!-- Decorative Contribution Snake -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anyideaiscosmic/anyideaiscosmic/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anyideaiscosmic/anyideaiscosmic/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/anyideaiscosmic/anyideaiscosmic/output/github-contribution-grid-snake.svg">
-  </picture>
-</p>
-
-</div>
