@@ -55,27 +55,41 @@
 
 ---
 
-## Engineering Standards
+<h2 align="center">Engineering Standards</h2>
 
-* **No Cherry-Picked Benchmarks:** Held-out evaluation splits are hash-isolated from training data (SHA-256 + substring guards in CI), and negative findings—such as the `43.8 pp` `pass@3` vs. `pass^3` gap and Run 1's `75.00%` multi-turn OWASP Agentic transfer gap are documented upfront in each `CASE_STUDY.md`.
+<div align="justify">
+
+* **No Cherry-Picked Benchmarks:** Held-out evaluation splits are hash-isolated from training data (SHA-256 + substring guards in CI), and negative findings—such as the `43.8 pp` `pass@3` vs. `pass^3` gap and Run 1's `75.00%` multi-turn OWASP Agentic transfer gap—are documented upfront in each `CASE_STUDY.md`.
 * **Adversarial Verification in CI:** Grader code is tested against explicit exploit scripts (source-DB tampering, SQLite `VIEW` spoofing, static output hardcoding), not just happy-path fixtures.
 * **Reproducible & NDA-Safe:** Every prompt, task container, exploit, and annotation across this portfolio is 100% original academic/synthetic work over public models, dual-licensed `MIT` (code) + `CC-BY-4.0` (datasets & rubrics).
 
+</div>
+
 ---
 
-## Core Technical Stack
+<h2 align="center">Core Technical Stack</h2>
+
+<div align="justify">
 
 * **Evaluation & Red-Teaming:** Harbor / Terminal-Bench 2.0+, NVIDIA Garak (`v0.18+`), Microsoft PyRIT (`v1.x`), LLM-as-a-Judge (Structured Outputs / Cohen's κ), ATIF Trajectory Auditing
 * **Post-Training & Serving:** Hugging Face TRL (`DPOTrainer`), PEFT / QLoRA (`bitsandbytes`), `vLLM`, Google GenAI SDK
 * **Systems & CI/CD:** Python, `pytest`, Docker (`--network none` sandboxing), GitHub Actions, SQLite / SQL, Linux / Bash
 
+</div>
+
 ---
 
-## Work With Me / Hiring
+<h2 align="center">Work With Me / Hiring</h2>
 
-Open to **AI Evaluation / Post-Training Engineering** roles and **fixed-scope B2B evaluation sprints** (agent verifier hardening, CI reliability & trace auditing, OWASP red-teaming + over-refusal baselines, and STEM rubric / judge calibration).
+<p align="center">
+  Open to <strong>AI Evaluation / Post-Training Engineering</strong> roles and <strong>fixed-scope B2B evaluation sprints</strong> (agent verifier hardening, CI reliability &amp; trace auditing, OWASP red-teaming + over-refusal baselines, and STEM rubric / judge calibration).
+</p>
+
+<div align="justify">
 
 * **LinkedIn:** [linkedin.com/in/muhammad-musa-ali-daud-iswandoko/](https://www.linkedin.com/in/muhammad-musa-ali-daud-iswandoko/)
 * **Email:** [cosmic0411@gmail.com](mailto:cosmic0411@gmail.com)
+
+</div>
 
 ---
