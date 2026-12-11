@@ -19,7 +19,7 @@
   </picture>
 </p>
 
-</div>
+<div align="center">
 
 # AI Evaluation, Red-Teaming & Post-Training Engineering
 
