@@ -26,7 +26,7 @@
 **Reproducible evaluation harnesses, anti-reward-hacking agent sandboxes, and closed-loop post-training pipelines that turn silent LLM failures into CI-gated engineering gains.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/muhammad-musa-ali-daud-iswandoko/)
-[![HF Dataset](https://huggingface.co)](https://huggingface.co/datasets/anyideaiscosmic/chem-rlhf-eval-suite)
+[![HF Dataset](https://img.shields.io)](https://huggingface.co/datasets/anyideaiscosmic/chem-rlhf-eval-suite)
 [![Email](https://img.shields.io/badge/Email-Work%20With%20Me-16a34a?style=flat-square&logo=gmail&logoColor=white)](mailto:cosmic0411@gmail.com)
 [![Data Policy](https://img.shields.io/badge/Data%20Policy-100%25%20NDA--Safe%20%26%20Synthetic-334155?style=flat-square)](#engineering-standards)
 <img src="https://komarev.com/ghpvc/?username=anyideaiscosmic&color=blue&style=flat-square" alt="Profile views" />
