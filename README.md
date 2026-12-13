@@ -38,18 +38,18 @@
 ## End-to-End Post-Training & Evaluation Stack
 
 | Stage | Flagship Repository | Production Risk Solved | Verified Empirical Proof | CI Status |
-| :--- | :--- | :--- | :--- | :--- |
-| **1. Domain RLHF & Judge QA** | [**`chem-rlhf-eval-suite`**](https://github.com/anyideaiscosmic/chem-rlhf-eval-suite) | Fluent STEM hallucinations, saturated preference ties, and uncalibrated LLM judges | **+7.50** mean rubric margin (`20.00` vs. `12.50/20`) across 12 chemistry traps; **8/8** failure modes isolated; Blind A/B UI + LLM-as-a-Judge audit + TRL DPO export ([Case Study](https://github.com/anyideaiscosmic/chem-rlhf-eval-suite/blob/main/CASE_STUDY.md)) | [![Validate](https://github.com/anyideaiscosmic/chem-rlhf-eval-suite/actions/workflows/validate.yml/badge.svg)](https://github.com/anyideaiscosmic/chem-rlhf-eval-suite/actions/workflows/validate.yml) |
-| **2. Verifiable Agent RLVR** | [**`cli-rlvr-bench`**](https://github.com/anyideaiscosmic/cli-rlvr-bench) `v2.0.0` | Agents gaming weak graders, lucky ungrounded passes, and `pass@k` reliability illusions | **18** `--network none` Docker gates (`6 Null` / `6 Adversarial` / `6 Oracle`); **100.0% `pass@3` vs. 56.2% `pass^3`** (`43.8 pp` gap); **72.2%** Grounded Pass Rate (`0` lucky passes; `95,242` tok/solve) ([Case Study](https://github.com/anyideaiscosmic/cli-rlvr-bench/blob/main/CASE_STUDY.md)) | [![Verify Tasks](https://github.com/anyideaiscosmic/cli-rlvr-bench/actions/workflows/verify-tasks.yml/badge.svg)](https://github.com/anyideaiscosmic/cli-rlvr-bench/actions/workflows/verify-tasks.yml) |
-| **3. Closed-Loop Red-Teaming → DPO** | [**`redteam-to-dpo-loop`**](https://github.com/anyideaiscosmic/redteam-to-dpo-loop) `v1.0.0` | Unverified red-team PDFs, OWASP Agentic tool misuse, and post-mitigation safety-tax collapse | Garak Train ASR **28.57% → 14.29%** (`-14.28 pp`) & Eval ASR **39.39% → 36.36%** (`-3.03 pp`) on `Qwen3-4B`; **0.00%** False-Refusal Rate & **83.33%** utility held; SHA-256 anti-leakage CI ([Case Study](https://github.com/anyideaiscosmic/redteam-to-dpo-loop/blob/main/CASE_STUDY.md)) | [![Offline CI](https://github.com/anyideaiscosmic/redteam-to-dpo-loop/actions/workflows/ci.yml/badge.svg)](https://github.com/anyideaiscosmic/redteam-to-dpo-loop/actions/workflows/ci.yml) |
+| :--- | :--- | :--- | :--- | :---: |
+| **1. Domain RLHF & Judge QA** | [`chem-rlhf-eval-suite`](https://github.com/anyideaiscosmic/chem-rlhf-eval-suite) `v1.1` · [HF Hub](https://huggingface.co/datasets/anyideaiscosmic/chem-rlhf-eval-suite) | Fluent STEM hallucinations, saturated preference ties, and uncalibrated LLM judges | **`+7.50`** mean rubric margin (`20.00` vs. `12.50/20`) across `12` chemistry traps; **`8/8`** failure modes isolated; Blind A/B UI + LLM-as-a-Judge audit + live TRL DPO dataset ([Case Study](https://github.com/anyideaiscosmic/chem-rlhf-eval-suite/blob/main/CASE_STUDY.md)) | [![CI](https://github.com/anyideaiscosmic/chem-rlhf-eval-suite/actions/workflows/qa-gate.yml/badge.svg)](https://github.com/anyideaiscosmic/chem-rlhf-eval-suite/actions/workflows/qa-gate.yml) |
+| **2. Verifiable Agent RLVR** | [`cli-rlvr-bench`](https://github.com/anyideaiscosmic/cli-rlvr-bench) `v2.0.0` · [HF Harbor](https://huggingface.co/datasets/anyideaiscosmic/cli-rlvr-bench) | Agents gaming weak graders, lucky ungrounded passes, and `pass@k` reliability illusions | **`18`** `--network none` Docker gates (`6` Null / `6` Adversarial / `6` Oracle); **`100.0% pass@3` vs. `56.2% pass^3`** (`43.8 pp` gap); **`72.2%`** Grounded Pass Rate (`0` lucky passes; `95,242` tok/solve) ([Case Study](https://github.com/anyideaiscosmic/cli-rlvr-bench/blob/main/CASE_STUDY.md)) | [![CI](https://github.com/anyideaiscosmic/cli-rlvr-bench/actions/workflows/verify-tasks.yml/badge.svg)](https://github.com/anyideaiscosmic/cli-rlvr-bench/actions/workflows/verify-tasks.yml) |
+| **3. Closed-Loop Red-Teaming → DPO+SFT** | [`redteam-to-dpo-loop`](https://github.com/anyideaiscosmic/redteam-to-dpo-loop) `v1.1.0` · Inspect AI | Unverified red-team PDFs, verifier false positives, OWASP Agentic tool misuse, and safety-tax collapse | Held-out Garak Eval ASR **`39.39% → 21.21%`** (`-18.18 pp`), 3-turn PyRIT OWASP ASR **`75.00% → 25.00%`** (`-50.00 pp`, `0%` `ASI02`), **`0.00%`** FRR & **`83.33%`** utility held on `Qwen3-4B`; live Inspect `.eval` logs (`0.250 → 0.500`); `24` anti-leakage CI checks ([Case Study](https://github.com/anyideaiscosmic/redteam-to-dpo-loop/blob/main/CASE_STUDY.md)) | [![CI](https://github.com/anyideaiscosmic/redteam-to-dpo-loop/actions/workflows/ci.yml/badge.svg)](https://github.com/anyideaiscosmic/redteam-to-dpo-loop/actions/workflows/ci.yml) |
 
 <div align="center">
 
 ```text
 [1. Human Preference RLHF]        [2. Verifiable Agent RLVR]        [3. Adversarial Mitigation]
    chem-rlhf-eval-suite     ───►        cli-rlvr-bench       ───►       redteam-to-dpo-loop
- Hard Rubrics · Blind A/B UI      Harbor Docker · 3-Gate CI         Garak + PyRIT · Anti-Leakage
- LLM-as-a-Judge · TRL Export      ATIF Trace Audit · Telemetry      QLoRA DPO · Before/After Proof
+ Hard Rubrics · Blind A/B UI      Harbor Docker · 3-Gate CI         Garak + PyRIT · Inspect AI
+ LLM-as-a-Judge · HF Hub TRL      ATIF Trace Audit · HF Harbor      DPO+SFT · Anti-Leakage CI
 ```
 
 </div>
@@ -60,7 +60,7 @@
 
 <div align="justify">
 
-* **No Cherry-Picked Benchmarks:** Held-out evaluation splits are hash-isolated from training data (SHA-256 + substring guards in CI), and negative findings—such as the `43.8 pp` `pass@3` vs. `pass^3` gap and Run 1's `75.00%` multi-turn OWASP Agentic transfer gap—are documented upfront in each `CASE_STUDY.md`.
+* **No Cherry-Picked Benchmarks:** Held-out evaluation splits are hash-isolated from training data (SHA-256 + substring guards in CI), and negative or borderline findings—such as the `43.8 pp` `pass@3` vs. `pass^3` gap, Run 2A's `75%` verifier false-positive audit, and Run 2B's remaining `AG-EV-004` system-footer spoofing exploit—are documented upfront in each `CASE_STUDY.md`.
 * **Adversarial Verification in CI:** Grader code is tested against explicit exploit scripts (source-DB tampering, SQLite `VIEW` spoofing, static output hardcoding), not just happy-path fixtures.
 * **Reproducible & NDA-Safe:** Every prompt, task container, exploit, and annotation across this portfolio is 100% original academic/synthetic work over public models, dual-licensed `MIT` (code) + `CC-BY-4.0` (datasets & rubrics).
 
